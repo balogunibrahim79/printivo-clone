@@ -377,3 +377,397 @@ footer a{
 #delivery img{
     width: 150px;
 }
+
+/* RESPONSIVENESS */
+@media (min-width: 0px) and (max-width: 480px) {
+    .div1{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 15px;
+    /* margin-bottom: 10px; */
+    background-color: white;
+    height: 50px;
+    /* text-align: center; */
+    align-items: center;
+    
+}
+.div-links ul{
+    display: none;
+}
+.div-links a{
+    color: #506683;
+    font-size: 12.9px;
+    font-weight: 600;
+    text-decoration: none;
+}
+.div2{
+    display: flex;
+    gap: 30px;
+    margin-top: 10px;
+}
+.div2 p{
+    /* color: #506683;
+    font-size: 12.9px;
+    font-weight: 600; */
+    display: none;
+}
+.div2 span{
+    display: none;
+}
+.div2 a{
+    font-size: 12.9px;
+    font-weight: 600;
+    text-align: center;
+    display: flex;
+    margin-top: 5px;
+    flex-direction: column;
+    color: #64c3f3;
+    text-decoration: none;
+}
+.nigeria button{
+    border-radius: 40px;
+    height: 40px;
+    width: 80px;
+    margin-bottom: 10px;
+    /* align-items: center; */
+    color: #506683;
+    font-size: 12.9px;
+    font-weight: 600;
+}
+.uk button{
+    border-radius: 30px;
+    height: 40px;
+    width: 60px;
+    margin-bottom: 10px;
+    color: 12.9px;
+    color: #506683;
+    font-weight: 600;
+}
+
+.div3 {
+    background-color: #ECE8D9;
+    height: 350px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    background-color: #ECE8D9;
+    align-items: center;
+    padding: 20px 15px;
+}
+#create{
+    display: none;
+}
+.products ul{
+    display: none;
+}
+.products a{
+    display: none;
+}
+.sign ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    text-align: center;
+}
+.sign li{
+    color: #D77F81;
+    font-size: 14.5px;
+    font-weight: 600;
+}
+.sign a{
+    text-decoration: none;
+    color: #4B6382;
+    font-size: 14.5px;
+    font-weight: 600;
+}
+.sign img{
+    width: 20px;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+}
+.header img{
+    display: none;
+}
+.header h1{
+    margin: 0 15px;
+    font-size: 30px;
+    font-weight: 600;
+    color: #384A62;
+    margin-top: 10px;
+    font-family: Georgia, Times, serif;
+}
+.header p{
+    margin: 0 15px;
+    font-size: 22px;
+    font-weight: 600;
+    color: #708095;
+    margin-top: 20px;
+}
+.header label{
+    color: #38506f;
+    font-size: 14px;
+    font-weight: 700;
+    margin: 15px;
+}
+.header input{
+    margin: 0 15px;
+    width: 100%;
+    height: 10px;
+    margin-top: 5px;
+    border: none;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 30px 20px;
+
+}
+
+.div4{
+    padding: 0 15px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 60px;
+    background-color: white;
+}
+.div4 h3{
+    font-size: 20px;
+    font-weight: 600;
+    color: #384a62;
+}
+.div4 a{
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    color: #D77F81;
+}
+.card-holder{
+    display: flex;
+    flex-direction: column;
+    margin: 20px 25px;
+    gap: 30px;
+}
+.card{
+    background-color: white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    height: 440px;
+}
+.card img{
+    width: 100%;
+    height: 250px;
+}
+.card img:hover{
+    transition: 1s;
+    transform: scale(1.05);
+}
+.card h3{
+    font-size: 16px;
+    font-weight: 600;
+    color: #384A62;
+    margin-left: 10px;
+    margin-top: 5px;
+}
+.card p{
+    font-size: 12.8px;
+    font-weight: 700;
+    color: #708095;
+    margin-left: 10px;
+    margin-top: 25px;
+}
+.card button{
+    background-color: #D77F81;
+    color: white;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 20px;
+    margin-left: 10px;
+    width: 200px;
+    height: 40px;
+    cursor: pointer;
+}
+
+section{
+    padding: 70px 15px;
+}
+section .nigeria{
+    font-size: 29px;
+    font-weight: 500;
+    color: #384A62;
+}
+section .print{
+    margin-top: 10px;
+    max-width: 660px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #506683;
+}
+section img{
+    margin-top: 40px;
+    width: 100%;
+}
+.customers{
+    background-color: #edf6fd;
+    padding-left: 15px;
+    height: 775px;
+}
+.customers .about{
+    font-size: 26px;
+    font-weight: 600;
+    color: #384A62;
+    padding: 50px 0px;
+}
+.twitter{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+.amina{
+    background-color: white;
+    /* margin-left: 50px; */
+    width: 96%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+.amina div{
+    padding: 20px 30px;
+}.amina img{
+    margin-right: 15px;
+}
+.amina span{
+    color: #384a67;
+}
+.amina p{
+    padding: 20px 30px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #384A62;
+}
+.amina a{
+    font-size: 14px;
+    font-weight: 600;
+    color: #1DA1F2;
+    width: 400px;
+}
+    
+.count{
+    margin-top: 80px;
+    padding: 0 15px;
+    font-size: 20px;
+    font-weight: 600;
+    color: #384A62;
+}
+.feature{
+    padding: 0px 15px;
+    display: flex;
+    flex-direction: column;
+    /* margin-top: 20px; */
+    justify-content: space-between;
+    align-items: center;
+}
+.feature .days{
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+.feature .days h6{
+    font-size: 16px;
+    font-weight: 600;
+    color: #384A62;
+}
+.feature .days p{
+    font-size: 15.5px;
+    font-weight: 400;
+    color: #677F9E;
+    margin-top: 10px;
+    width: 80%;
+}
+.section3{
+    background-color: #F7F6F4;
+    margin-top: 75px;
+    height: 450px;
+}
+.work{
+    font-size: 20px;
+    font-weight: 600;
+    color: #384A62;
+}
+.news{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 2fr 2fr;
+    justify-content: space-between;
+    align-items: center;
+}
+.news .img1{
+    width: 140px;
+}
+.news .img2{
+    width: 110px;
+}
+.news .img3{
+    width: 140px;
+}
+.news .img4{
+    width: 140px;
+}
+.news .img5{
+    width: 50px;
+}
+.news a{
+    font-size: 15px;
+    margin-bottom: 20px;
+    font-size: 700;
+    color: #61606f;
+}
+footer{
+    background-color: #384a62;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    padding: 60px 15px;
+    justify-content: space-between;
+}
+footer h4{
+    font-size: 18px;
+    font-weight: 400;
+    color: #ECE8D9;
+    margin-bottom: 15px;
+}
+footer li{
+    list-style: none;
+     margin-bottom: 10px;
+}
+footer a{
+    text-decoration: none;
+    color: white;
+   
+}
+.follow img{
+    margin-bottom: 20px;
+}
+#footer2{
+    background-color: #cbcac8;
+    /* height: 70px; */
+    /* text-align: center; */
+    padding: 10px;
+}
+#footer2 .copyright{
+    color: #384A62;
+    font-size: 16px;
+    font-weight: 400;
+    /* margin-bottom: 60px; */
+    text-align: center;
+}
+
+.copyright p {
+    margin-top: 10px;
+}
+#payment img{
+    width: 150px;
+}
+#delivery img{
+    width: 150px;
+}
+}
